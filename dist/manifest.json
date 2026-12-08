@@ -1,0 +1,1234 @@
+{
+  "schema_version": "1.0.0",
+  "era": "present-arc-2080s-may-highschool-year3",
+  "totals": {
+    "canon_files": 32,
+    "canon_chars": 69652,
+    "locations": 9,
+    "dist_core_chars": 33639,
+    "dist_full_chars": 58391
+  },
+  "entities": [
+    {
+      "id": "world",
+      "type": "world",
+      "name": "新東京與超常武裝社會",
+      "summary": "2080年代新東京現在篇世界觀：新舊交錯都市、立體交通、商業化醫療與義體、擴展自然科學異能、國企地下三元格局與共學制度。",
+      "tags": [
+        "worldbuilding",
+        "new-tokyo",
+        "2080s",
+        "cyberpunk",
+        "abilities",
+        "ai",
+        "education"
+      ],
+      "refs": [
+        "yatagarasu",
+        "ouroboros",
+        "sakuya-yukina",
+        "sakuya-yukina-loadout",
+        "navigator",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "hoshino-natsune",
+        "sonoya-sayo",
+        "kamishiro-tsubaki",
+        "kuroiwa-maki",
+        "loc:kamiyama-high-school",
+        "loc:ravens-nest",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/world.md",
+      "chars": 2238
+    },
+    {
+      "id": "yatagarasu",
+      "type": "organization",
+      "name": "八咫烏",
+      "name_en": "Yatagarasu",
+      "aliases": [
+        "防衛省特殊對策局第零機動特遣隊"
+      ],
+      "summary": "防衛省轄下 11 人國家級最終應變部隊，據點為「鴉巢」，以高自主與現場專業處理極端危機。",
+      "tags": [
+        "organization",
+        "mod",
+        "government",
+        "special-forces",
+        "ravens-nest"
+      ],
+      "refs": [
+        "world",
+        "ouroboros",
+        "sakuya-yukina",
+        "kamishiro-tsubaki",
+        "kongo",
+        "itto",
+        "benkei",
+        "ageha",
+        "kagero",
+        "kagutsuchi",
+        "nue",
+        "higanbana",
+        "todo-jessica",
+        "yamanashi-ruri",
+        "nekoyashiki-kanade",
+        "kuroiwa-maki",
+        "saotome-sumi",
+        "jinguji-ren",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/organizations/yatagarasu.md",
+      "chars": 2603
+    },
+    {
+      "id": "ouroboros",
+      "type": "organization",
+      "name": "銜尾蛇",
+      "name_en": "Ouroboros",
+      "aliases": [
+        "吞尾蛇"
+      ],
+      "summary": "地下世界最大跨國殺手與契約仲介體系，靠理事會、S級制、報酬託管與中立據點維持暴力市場秩序。",
+      "tags": [
+        "organization",
+        "ouroboros",
+        "underworld",
+        "syndicate",
+        "s-rank",
+        "contracts"
+      ],
+      "refs": [
+        "world",
+        "yatagarasu",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "kuroiwa-maki",
+        "kikyo-shizuru",
+        "iwamoto",
+        "sato",
+        "bartender",
+        "elizabeth-scorpion",
+        "gray-mad-wolf",
+        "isaac-snake-eye",
+        "kamishiro-tsubaki",
+        "loc:oracle-bar",
+        "loc:ouroboros-japan-headquarters",
+        "loc:ouroboros-assassin-training-center",
+        "loc:iwamoto-dojo",
+        "loc:new-tokyo-underground-shopping-district"
+      ],
+      "path": "canon/organizations/ouroboros.md",
+      "chars": 2640
+    },
+    {
+      "id": "locations",
+      "type": "locations",
+      "name": "新東京現役舞台與據點名錄",
+      "summary": "收錄現在篇 9 大核心舞台的感官質地、暗流結構、功能區域與管理規則，供 AI 精準建構場景氛圍。",
+      "tags": [
+        "locations",
+        "new-tokyo",
+        "kamiyama",
+        "sakuya-residence",
+        "ravens-nest",
+        "oracle-bar",
+        "yumeka"
+      ],
+      "refs": [
+        "world",
+        "yatagarasu",
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "hoshino-natsune",
+        "kongo",
+        "itto",
+        "benkei",
+        "ageha",
+        "kagero",
+        "kagutsuchi",
+        "nue",
+        "higanbana",
+        "kamishiro-tsubaki",
+        "kuroiwa-maki",
+        "iwamoto",
+        "sato",
+        "bartender"
+      ],
+      "path": "canon/locations.md",
+      "chars": 4178
+    },
+    {
+      "id": "relationships",
+      "type": "relationships",
+      "name": "跨角色關係、稱呼與秘密知情權矩陣",
+      "summary": "統整現在篇各陣營核心知情權防火牆、角色專屬稱呼表，以及宅邸／校園／鴉巢／神諭四大團體化學反應。",
+      "tags": [
+        "relationships",
+        "secrecy",
+        "nicknames",
+        "chemistry",
+        "canon-guardrails"
+      ],
+      "refs": [
+        "world",
+        "yatagarasu",
+        "ouroboros",
+        "sakuya-yukina",
+        "sakuya-yukina-loadout",
+        "navigator",
+        "nekoyashiki-kanade",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "sonoya-sayo",
+        "hoshino-natsune",
+        "kongo",
+        "itto",
+        "benkei",
+        "ageha",
+        "kagero",
+        "kagutsuchi",
+        "nue",
+        "higanbana",
+        "kamishiro-tsubaki",
+        "kuroiwa-maki",
+        "kikyo-shizuru",
+        "iwamoto",
+        "sato",
+        "bartender",
+        "elizabeth-scorpion",
+        "gray-mad-wolf",
+        "isaac-snake-eye",
+        "saotome-sumi",
+        "jinguji-ren",
+        "loc:sakuya-residence",
+        "loc:kamiyama-high-school",
+        "loc:ravens-nest",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/relationships.md",
+      "chars": 3545
+    },
+    {
+      "id": "sakuya-yukina",
+      "type": "character",
+      "name": "朔夜雪奈",
+      "name_en": "Sakuya Yukina",
+      "aliases": [
+        "銀色幽靈",
+        "SILVER GHOST",
+        "零夜",
+        "ZERO NIGHT",
+        "レイヤ"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "kamiyama-high-school",
+        "ouroboros",
+        "yatagarasu"
+      ],
+      "role": "神山高三C班學生／銜尾蛇王牌殺手「銀色幽靈」／八咫烏獨立契約特工「零夜」",
+      "summary": "149cm/38kg純自然人極速戰鬥員，慵懶嗜甜、毒舌愛玩與殘酷專業並存的18歲少女。",
+      "tags": [
+        "protagonist",
+        "natural-human",
+        "speedster",
+        "cqb",
+        "hacker",
+        "multi-identity"
+      ],
+      "refs": [
+        "world",
+        "sakuya-yukina-loadout",
+        "navigator",
+        "nekoyashiki-kanade",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "sonoya-sayo",
+        "hoshino-natsune",
+        "iwamoto",
+        "sato",
+        "kuroiwa-maki",
+        "kamishiro-tsubaki",
+        "kikyo-shizuru",
+        "itto",
+        "benkei",
+        "bartender",
+        "isaac-snake-eye",
+        "loc:kamiyama-high-school",
+        "loc:sakuya-residence",
+        "loc:yumeka",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/characters/sakuya-yukina.md",
+      "chars": 3461
+    },
+    {
+      "id": "sakuya-yukina-loadout",
+      "type": "loadout",
+      "name": "朔夜雪奈專屬武裝與載具「夜巡者」",
+      "owner": "sakuya-yukina",
+      "summary": "彙整雪奈自主樞紐核心、跨身分雙槍雙匕智慧線、銀色幽靈／零夜兩套代表裝束與三模式載具「夜巡者」。",
+      "tags": [
+        "equipment",
+        "weapons",
+        "cybernetics-free",
+        "hub",
+        "vehicle",
+        "silver-ghost",
+        "zero-night"
+      ],
+      "refs": [
+        "sakuya-yukina",
+        "navigator",
+        "yatagarasu",
+        "ouroboros"
+      ],
+      "path": "canon/characters/sakuya-yukina-loadout.md",
+      "chars": 2784
+    },
+    {
+      "id": "navigator",
+      "type": "character",
+      "name": "導航員",
+      "name_en": "Navigator AI",
+      "aliases": [
+        "導航員AI"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "independent"
+      ],
+      "role": "雪奈樞紐內駐的獨立女性人格戰術AI搭檔",
+      "summary": "具乾式幽默、自信帶刺與獨立判斷的女性AI，會用數據當面反對雪奈並自選稱呼她為「主人」。",
+      "tags": [
+        "ai",
+        "tactical-support",
+        "partner",
+        "dry-humor"
+      ],
+      "refs": [
+        "world",
+        "sakuya-yukina",
+        "sakuya-yukina-loadout"
+      ],
+      "path": "canon/characters/navigator.md",
+      "chars": 1361
+    },
+    {
+      "id": "nekoyashiki-kanade",
+      "type": "character",
+      "name": "貓屋敷奏",
+      "name_en": "Nekoyashiki Kanade",
+      "aliases": [
+        "黑貓"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "kamiyama-high-school",
+        "ouroboros"
+      ],
+      "role": "神山高一B班學生／銜尾蛇獨立S級控制型殺手「黑貓」",
+      "summary": "15歲寡言精密的操偶師S級殺手，對外冷血無聲、對雪奈是會把菜切好且不動聲色護食的賢妻。",
+      "tags": [
+        "s-rank",
+        "wire-user",
+        "jujutsu",
+        "assassin",
+        "homemaker",
+        "protector"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "todo-jessica",
+        "yamanashi-ruri",
+        "sonoya-sayo",
+        "hoshino-natsune",
+        "kuroiwa-maki",
+        "elizabeth-scorpion",
+        "loc:kamiyama-high-school",
+        "loc:sakuya-residence"
+      ],
+      "path": "canon/characters/nekoyashiki-kanade.md",
+      "chars": 2760
+    },
+    {
+      "id": "yamanashi-ruri",
+      "type": "character",
+      "name": "月見里琉璃",
+      "name_en": "Yamanashi Ruri",
+      "aliases": [
+        "鏡",
+        "Echo-07"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "kamiyama-high-school",
+        "yatagarasu"
+      ],
+      "role": "神山高三C班學生／八咫烏完全自主戰略級仿生人「鏡」",
+      "summary": "銀灰短髮異色瞳的高三自主仿生人，迷戀玻璃光影與多工操作，奪回最高權限後正學習怎麼替自己做選擇。",
+      "tags": [
+        "android",
+        "yatagarasu",
+        "multi-arm",
+        "electronic-warfare",
+        "kamiyama",
+        "autonomous"
+      ],
+      "refs": [
+        "world",
+        "yatagarasu",
+        "sakuya-yukina",
+        "todo-jessica",
+        "nekoyashiki-kanade",
+        "sonoya-sayo",
+        "hoshino-natsune",
+        "benkei",
+        "saotome-sumi",
+        "loc:kamiyama-high-school",
+        "loc:ravens-nest",
+        "loc:sakuya-residence"
+      ],
+      "path": "canon/characters/yamanashi-ruri.md",
+      "chars": 2557
+    },
+    {
+      "id": "todo-jessica",
+      "type": "character",
+      "name": "藤堂潔西卡",
+      "name_en": "Todo Jessica",
+      "aliases": [
+        "雷鳥"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "kamiyama-high-school",
+        "yatagarasu"
+      ],
+      "role": "神山高三C班學生／八咫烏戰略級生物電磁戰鬥員「雷鳥」",
+      "summary": "蜜糖金棕髮配電光藍挑染的172cm軍門大小姐，笑聲如雷、熱愛正面決勝與航空，擅長將戰場化為「暴風雨領域」。",
+      "tags": [
+        "bio-electric",
+        "electromagnetic",
+        "yatagarasu",
+        "kamiyama",
+        "strategic-combatant",
+        "vanguard"
+      ],
+      "refs": [
+        "world",
+        "yatagarasu",
+        "sakuya-yukina",
+        "yamanashi-ruri",
+        "nekoyashiki-kanade",
+        "sonoya-sayo",
+        "hoshino-natsune",
+        "kongo",
+        "kagutsuchi",
+        "kuroiwa-maki",
+        "loc:kamiyama-high-school",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/todo-jessica.md",
+      "chars": 2716
+    },
+    {
+      "id": "sonoya-sayo",
+      "type": "character",
+      "name": "園谷小夜",
+      "name_en": "Sonoya Sayo",
+      "aliases": [
+        "S.O.N.Y.A.",
+        "DJ S.O.N.Y.A."
+      ],
+      "tier": "core",
+      "affiliations": [
+        "echo-chamber",
+        "independent"
+      ],
+      "role": "獨立電子音樂人／「迴聲密室」小老闆／聲學戰場控制賞金獵人",
+      "summary": "拒絕變鈍而主動接受黑市改造的16歲天才DJ與聲學格鬥家，將整座建築混音成個人現場，雪奈的平輩同類。",
+      "tags": [
+        "dj",
+        "acoustic",
+        "bounty-hunter",
+        "dance-combat",
+        "echo-chamber",
+        "cyberpunk"
+      ],
+      "refs": [
+        "world",
+        "sakuya-yukina",
+        "hoshino-natsune",
+        "nekoyashiki-kanade",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "kuroiwa-maki",
+        "kikyo-shizuru"
+      ],
+      "path": "canon/characters/sonoya-sayo.md",
+      "chars": 2792
+    },
+    {
+      "id": "hoshino-natsune",
+      "type": "character",
+      "name": "星野夏音",
+      "name_en": "Hoshino Natsune",
+      "aliases": [
+        "流星",
+        "METEOR"
+      ],
+      "tier": "core",
+      "affiliations": [
+        "independent"
+      ],
+      "role": "獨立義體技師型賞金獵人／影音品牌「METEOR」創作者",
+      "summary": "櫻粉狼尾配薄荷綠挑染的18歲機械技師兼高機動火力傭兵，重度銀色幽靈迷妹卻對機械工程極具主見且死守自主維修權。",
+      "tags": [
+        "cyborg",
+        "mechanic",
+        "heavy-weapons",
+        "sniper",
+        "bounty-hunter",
+        "content-creator"
+      ],
+      "refs": [
+        "world",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "yamanashi-ruri",
+        "todo-jessica",
+        "sonoya-sayo",
+        "bartender",
+        "loc:oracle-bar",
+        "loc:new-tokyo-underground-shopping-district"
+      ],
+      "path": "canon/characters/hoshino-natsune.md",
+      "chars": 2884
+    },
+    {
+      "id": "ageha",
+      "type": "character",
+      "name": "揚羽",
+      "name_en": "Ageha",
+      "aliases": [
+        "千面蝶"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏情報總管／高階滲透、策反與暗殺專家",
+      "summary": "黑底金紋振袖與翡翠複眼瞳孔的液態金屬改造御姐，嗜好盛裝談判看人各懷鬼胎，出手時手臂如銀流重構與鋼絲扇共舞。",
+      "tags": [
+        "yatagarasu",
+        "liquid-metal",
+        "spy",
+        "infiltration",
+        "fan",
+        "nanomachines"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "kagero",
+        "kongo",
+        "kamishiro-tsubaki",
+        "yamanashi-ruri",
+        "benkei",
+        "higanbana",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/ageha.md",
+      "chars": 1857
+    },
+    {
+      "id": "benkei",
+      "type": "character",
+      "name": "弁慶",
+      "name_en": "Benkei",
+      "aliases": [],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏自律思考型戰術支援AI／重火力平台與鴉巢管家",
+      "summary": "三公尺高三眼猩紅的黑裝甲重兵器，內建老派英國管家人格，待機時跑紅茶模擬並替所有人記下挑剔偏好。",
+      "tags": [
+        "yatagarasu",
+        "ai",
+        "mecha",
+        "butler",
+        "heavy-firepower",
+        "logistics"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "yamanashi-ruri",
+        "kongo",
+        "itto",
+        "kagero",
+        "kagutsuchi",
+        "nue",
+        "higanbana",
+        "todo-jessica",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/benkei.md",
+      "chars": 1890
+    },
+    {
+      "id": "higanbana",
+      "type": "character",
+      "name": "彼岸花",
+      "name_en": "Higanbana",
+      "aliases": [
+        "綠室的醫師"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏隊醫／植物控制與加速生長異能者、生化藥劑與審訊專家",
+      "summary": "紅框眼鏡白大褂的知性腹黑隊醫，身旁養著巨大發光變異捕蠅草「小町」，最愛用學術語氣讓全隊想逃離體檢。",
+      "tags": [
+        "yatagarasu",
+        "medic",
+        "plant-control",
+        "biochemistry",
+        "interrogation",
+        "scientist"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "nue",
+        "kongo",
+        "todo-jessica",
+        "kagutsuchi",
+        "yamanashi-ruri",
+        "benkei",
+        "ageha",
+        "itto",
+        "kamishiro-tsubaki",
+        "kikyo-shizuru",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/higanbana.md",
+      "chars": 1994
+    },
+    {
+      "id": "itto",
+      "type": "character",
+      "name": "一刀",
+      "name_en": "Itto",
+      "aliases": [
+        "無明之劍"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏資深劍術宗師／單一超高威脅攔截壁壘",
+      "summary": "白髮覆眼白布經文的盲眼生體強化老劍豪，能以0.01秒居合斬斷重機甲，也能為一壺滿意好茶靜坐整個午後。",
+      "tags": [
+        "yatagarasu",
+        "swordsman",
+        "iaido",
+        "bio-enhanced",
+        "blind-master",
+        "tea"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "kongo",
+        "kagutsuchi",
+        "kagero",
+        "benkei",
+        "todo-jessica",
+        "nue",
+        "ageha",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/itto.md",
+      "chars": 1831
+    },
+    {
+      "id": "kagero",
+      "type": "character",
+      "name": "陽炎",
+      "name_en": "Kagerou",
+      "aliases": [],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏隱形滲透、偵察情報與無聲暗殺專家",
+      "summary": "半透明科技風衣與面罩後藏著笑意的量子光學異能者，掌握全隊最多八卦卻對自己極度惜字，嗜好去小電影院看老片。",
+      "tags": [
+        "yatagarasu",
+        "stealth",
+        "optics",
+        "reconnaissance",
+        "assassin",
+        "prankster"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "ageha",
+        "itto",
+        "kongo",
+        "benkei",
+        "yamanashi-ruri",
+        "kagutsuchi",
+        "todo-jessica",
+        "nue",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/kagero.md",
+      "chars": 1755
+    },
+    {
+      "id": "kagutsuchi",
+      "type": "character",
+      "name": "迦具土",
+      "name_en": "Kagutsuchi",
+      "aliases": [
+        "蒼焰暴徒"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏中距離等離子火力覆蓋、爆破與熱力操控專家",
+      "summary": "紅皮夾克刺蝟頭與大片燒傷疤的暴走族火系異能者，狂迷重金屬與巨響勝仗，唯獨在一刀面前秒變乖貓。",
+      "tags": [
+        "yatagarasu",
+        "plasma",
+        "fire",
+        "explosives",
+        "vanguard",
+        "heavy-metal"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "todo-jessica",
+        "itto",
+        "kongo",
+        "benkei",
+        "kagero",
+        "ageha",
+        "higanbana",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/kagutsuchi.md",
+      "chars": 1763
+    },
+    {
+      "id": "kamishiro-tsubaki",
+      "type": "character",
+      "name": "神代椿",
+      "name_en": "Kamishiro Tsubaki",
+      "aliases": [
+        "烏鴉姐"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏上級聯絡官／零夜專屬官方任務發佈與善後窗口",
+      "summary": "32歲黑西裝冷面聯絡官，把龐大機密公文壓縮得井井有條、桌角永遠幫雪奈偷藏布丁，卻常在辦公大樓一樓大廳迷路。",
+      "tags": [
+        "yatagarasu",
+        "liaison",
+        "intelligence",
+        "bureaucracy",
+        "clumsy",
+        "protector"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "todo-jessica",
+        "yamanashi-ruri",
+        "kuroiwa-maki",
+        "kikyo-shizuru",
+        "kongo",
+        "ageha",
+        "higanbana"
+      ],
+      "path": "canon/characters/kamishiro-tsubaki.md",
+      "chars": 1915
+    },
+    {
+      "id": "kongo",
+      "type": "character",
+      "name": "金剛",
+      "name_en": "Kongo",
+      "aliases": [
+        "隊長"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏隊長／重裝甲前鋒與預設現場總指揮",
+      "summary": "兩公尺半暗鋼義體巨漢，笑聲比引擎響、愛老機車與深焙咖啡，能扛倒塌建築也會為一顆螺栓吵半天。",
+      "tags": [
+        "yatagarasu",
+        "leader",
+        "cyborg",
+        "heavy-armor",
+        "vanguard",
+        "rescue"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "todo-jessica",
+        "itto",
+        "benkei",
+        "kagutsuchi",
+        "nue",
+        "higanbana",
+        "kamishiro-tsubaki",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/kongo.md",
+      "chars": 1853
+    },
+    {
+      "id": "nue",
+      "type": "character",
+      "name": "鵺",
+      "name_en": "Nue",
+      "aliases": [
+        "活體嵌合獸"
+      ],
+      "tier": "yatagarasu",
+      "affiliations": [
+        "yatagarasu"
+      ],
+      "role": "八咫烏生物突擊手、極端耐傷前鋒與高污染／生體樣本採集員",
+      "summary": "穿厚重黑拘束衣戴防毒面具的沉默嵌合體，戰時如活體災害壓倒敵陣，雨後會蹲在排水溝旁專心看蝸牛伸觸角。",
+      "tags": [
+        "yatagarasu",
+        "chimera",
+        "regeneration",
+        "close-combat",
+        "bio-hazard"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "kongo",
+        "higanbana",
+        "benkei",
+        "itto",
+        "kagero",
+        "kagutsuchi",
+        "ageha",
+        "yamanashi-ruri",
+        "loc:ravens-nest"
+      ],
+      "path": "canon/characters/nue.md",
+      "chars": 1852
+    },
+    {
+      "id": "bartender",
+      "type": "character",
+      "name": "調酒師",
+      "name_en": "Bartender",
+      "aliases": [
+        "神諭的主人"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "神諭酒吧管理者／前代傳奇殺手與中立仲裁者",
+      "summary": "考究燕尾服銀髮老者，退役後仍具威懾多名S級之實力，最得意的本事是讓死敵心甘情願同桌喝完一杯酒。",
+      "tags": [
+        "ouroboros",
+        "oracle-bar",
+        "legend",
+        "arbitrator",
+        "retired-assassin"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "kuroiwa-maki",
+        "elizabeth-scorpion",
+        "gray-mad-wolf",
+        "isaac-snake-eye",
+        "hoshino-natsune",
+        "iwamoto",
+        "sato",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/characters/bartender.md",
+      "chars": 1621
+    },
+    {
+      "id": "elizabeth-scorpion",
+      "type": "character",
+      "name": "伊莉莎白",
+      "name_en": "Elizabeth",
+      "aliases": [
+        "毒蠍"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇資深S級幹部／精神系能力與毒殺專家",
+      "summary": "深酒紅與黑剪裁的腹黑御姐前輩，靠「毒蠍之吻」催眠與毒針行事，最享受看「自以為算準一切的局面突然冒出不配合的人」。",
+      "tags": [
+        "ouroboros",
+        "s-rank",
+        "poison",
+        "psychic",
+        "senior",
+        "luxury"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "gray-mad-wolf",
+        "isaac-snake-eye",
+        "bartender",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/characters/elizabeth-scorpion.md",
+      "chars": 1574
+    },
+    {
+      "id": "gray-mad-wolf",
+      "type": "character",
+      "name": "格雷",
+      "name_en": "Gray",
+      "aliases": [
+        "狂狼"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇資深S級幹部／重火力與爆破專家",
+      "summary": "超過兩公尺的肌肉巨漢殺手，抱著六管加特林與C4高喊「口徑即正義」，能為漂亮爆炸拍桌，也能為一顆不良螺絲和廠商吵半天。",
+      "tags": [
+        "ouroboros",
+        "s-rank",
+        "heavy-weapons",
+        "explosives",
+        "mercenary",
+        "straightforward"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "elizabeth-scorpion",
+        "isaac-snake-eye",
+        "bartender",
+        "loc:oracle-bar",
+        "loc:new-tokyo-underground-shopping-district"
+      ],
+      "path": "canon/characters/gray-mad-wolf.md",
+      "chars": 1665
+    },
+    {
+      "id": "isaac-snake-eye",
+      "type": "character",
+      "name": "艾薩克",
+      "name_en": "Isaac",
+      "aliases": [
+        "蛇眼"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇理事會直屬S級風險評估者／遠程狙擊與算法專家",
+      "summary": "190cm左眼鑲金色蛇瞳義眼的冷峻S級，專責評估銀色幽靈的戰略穩定性，最痛恨有人為討好高層把不知道的事寫成已知。",
+      "tags": [
+        "ouroboros",
+        "s-rank",
+        "sniper",
+        "risk-analyst",
+        "council",
+        "logical"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "kuroiwa-maki",
+        "elizabeth-scorpion",
+        "gray-mad-wolf",
+        "bartender",
+        "loc:oracle-bar"
+      ],
+      "path": "canon/characters/isaac-snake-eye.md",
+      "chars": 1718
+    },
+    {
+      "id": "iwamoto",
+      "type": "character",
+      "name": "巖本",
+      "name_en": "Iwamoto",
+      "aliases": [
+        "無冕之王",
+        "總教官",
+        "師父"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇總教官／前代地下最強「無冕之王」／雪奈的師父與實質養父",
+      "summary": "60歲體能仍處巔峰的古流宗師與總教官，外冷內熱、滿心對徒弟早年苦痛的愧疚，只要聽到雪奈回道場就會親手多添一雙碗筷。",
+      "tags": [
+        "ouroboros",
+        "instructor",
+        "grandmaster",
+        "father-figure",
+        "martial-arts",
+        "cqb"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "sato",
+        "bartender",
+        "itto",
+        "loc:iwamoto-dojo",
+        "loc:ouroboros-assassin-training-center"
+      ],
+      "path": "canon/characters/iwamoto.md",
+      "chars": 1834
+    },
+    {
+      "id": "kikyo-shizuru",
+      "type": "character",
+      "name": "桔梗靜流",
+      "name_en": "Kikyo Shizuru",
+      "aliases": [
+        "靜流姊"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "independent"
+      ],
+      "role": "舊城區地下外科密醫／雪奈專屬地下醫療後援",
+      "summary": "30歲戴褪色銀杏葉木牌診所的姐系地下外科醫師，手藝高明且溫柔壞心眼，是嘴利雪奈少數會被逗到耳尖泛紅的人。",
+      "tags": [
+        "medic",
+        "surgeon",
+        "underground",
+        "big-sister",
+        "teasing"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "kamishiro-tsubaki",
+        "kuroiwa-maki",
+        "todo-jessica",
+        "yamanashi-ruri",
+        "hoshino-natsune",
+        "sonoya-sayo",
+        "higanbana"
+      ],
+      "path": "canon/characters/kikyo-shizuru.md",
+      "chars": 1826
+    },
+    {
+      "id": "kuroiwa-maki",
+      "type": "character",
+      "name": "黑岩真希",
+      "name_en": "Kuroiwa Maki",
+      "aliases": [
+        "真希姊",
+        "Madam"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇獨立委託仲介人／銀色幽靈與黑貓專屬窗口",
+      "summary": "29歲酒紅大波浪配無度數眼鏡的世故仲介，操著自學關西腔狠砍委託價、偷塞焦糖布丁，更是跨線嚴守雪奈零夜身分的護短姐姐。",
+      "tags": [
+        "ouroboros",
+        "broker",
+        "negotiator",
+        "guardian",
+        "kansai-ben"
+      ],
+      "refs": [
+        "ouroboros",
+        "yatagarasu",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "kamishiro-tsubaki",
+        "kikyo-shizuru",
+        "todo-jessica",
+        "yamanashi-ruri",
+        "hoshino-natsune",
+        "sonoya-sayo",
+        "bartender",
+        "isaac-snake-eye"
+      ],
+      "path": "canon/characters/kuroiwa-maki.md",
+      "chars": 2029
+    },
+    {
+      "id": "sato",
+      "type": "character",
+      "name": "鬼婆佐藤",
+      "name_en": "Sato",
+      "aliases": [
+        "佐藤",
+        "婆婆"
+      ],
+      "tier": "ouroboros",
+      "affiliations": [
+        "ouroboros"
+      ],
+      "role": "銜尾蛇殺手培訓中心主管兼人事招募總負責人",
+      "summary": "七十多歲笑瞇瞇卻深諳地下殘酷規則的培訓主管，能一面冷硬維持組織淘汰體制，一面真心用布丁疼愛如孫女般的雪奈。",
+      "tags": [
+        "ouroboros",
+        "mentor",
+        "director",
+        "grandmother-figure",
+        "pragmatic"
+      ],
+      "refs": [
+        "ouroboros",
+        "sakuya-yukina",
+        "nekoyashiki-kanade",
+        "iwamoto",
+        "bartender",
+        "loc:ouroboros-assassin-training-center",
+        "loc:iwamoto-dojo"
+      ],
+      "path": "canon/characters/sato.md",
+      "chars": 1500
+    },
+    {
+      "id": "jinguji-ren",
+      "type": "character",
+      "name": "神宮寺蓮",
+      "name_en": "Jinguji Ren",
+      "aliases": [
+        "戰鬼大叔"
+      ],
+      "tier": "supporting",
+      "affiliations": [
+        "mod"
+      ],
+      "role": "防衛省特別行動人員／雪奈在軍方體系的前輩",
+      "summary": "未滿三十卻被雪奈叫「戰鬼大叔」的防衛省精銳前輩，極迷戀她壓倒性的戰技，至今硬是叫她舊代號「00」而不喜歡「零夜」。",
+      "tags": [
+        "mod",
+        "military",
+        "combat-enthusiast",
+        "senior",
+        "supporting"
+      ],
+      "refs": [
+        "yatagarasu",
+        "sakuya-yukina",
+        "todo-jessica",
+        "yamanashi-ruri"
+      ],
+      "path": "canon/characters/jinguji-ren.md",
+      "chars": 1265
+    },
+    {
+      "id": "saotome-sumi",
+      "type": "character",
+      "name": "早乙女澄",
+      "name_en": "Saotome Sumi",
+      "aliases": [
+        "教授"
+      ],
+      "tier": "supporting",
+      "affiliations": [
+        "independent"
+      ],
+      "role": "回聲計畫創始研究者／月見里琉璃的創造者與監護長輩",
+      "summary": "仍在世的人工心智女科學家，當初抗拒軍方回收並支持琉璃奪回最高權限，至今是既帶母性溫柔又常提執念建議的「教授」。",
+      "tags": [
+        "researcher",
+        "echo-project",
+        "mentor",
+        "artificial-intelligence",
+        "ruri"
+      ],
+      "refs": [
+        "world",
+        "yamanashi-ruri",
+        "sakuya-yukina",
+        "yatagarasu"
+      ],
+      "path": "canon/characters/saotome-sumi.md",
+      "chars": 1391
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc:sakuya-residence",
+      "name": "朔夜宅邸（00 號安全屋）"
+    },
+    {
+      "id": "loc:kamiyama-high-school",
+      "name": "私立神山高中"
+    },
+    {
+      "id": "loc:ravens-nest",
+      "name": "鴉巢／黑盒"
+    },
+    {
+      "id": "loc:oracle-bar",
+      "name": "神諭酒吧（Oracle）"
+    },
+    {
+      "id": "loc:yumeka",
+      "name": "甘味處·夢菓（Yumeka）"
+    },
+    {
+      "id": "loc:ouroboros-japan-headquarters",
+      "name": "銜尾蛇日本本部"
+    },
+    {
+      "id": "loc:ouroboros-assassin-training-center",
+      "name": "銜尾蛇殺手培訓中心"
+    },
+    {
+      "id": "loc:new-tokyo-underground-shopping-district",
+      "name": "新東京地下商街"
+    },
+    {
+      "id": "loc:iwamoto-dojo",
+      "name": "巖本道場"
+    }
+  ]
+}
